@@ -1,0 +1,31 @@
+# Obsidian Vault - separate git repo
+Obsidian Vault/
+
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.blg
+*.bbl
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python
+__pycache__/
+*.pyc
+.env
+
+# Visual Studio Code
+.vscode/
+.settings/
+
+# Temp files
+*.tmp
+*.bak

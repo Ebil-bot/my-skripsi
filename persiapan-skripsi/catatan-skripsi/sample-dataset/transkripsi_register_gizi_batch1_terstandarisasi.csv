@@ -1,0 +1,65 @@
+no,hari_tanggal,nama_pasien,umur,jenis_kelamin,alamat,diagnosa_medis,diet,keterangan
+1,1-9-2026,Khotimah,49 th,P,Sentol Daya,Vertigo,TKTP,-
+2,1-9-2026,Ainul Yakin,25 th,L,Karduluk,Observasi Febris,TKTP,-
+3,1-9-2026,Khairiyah,55 th,P,Larangan Perreng,Observasi Typhoid,TKTP,-
+4,1-9-2026,Moh. Affan,1 th,L,Prenduan,GEA,R. Serat,-
+5,1-9-2026,Munhadi,60 th,L,Larangan Perreng,Observasi Febris,TKTP,-
+6,1-9-2026,Dahriyah,56 th,P,Pakamban Daya,KLL,TKTP,-
+7,1-9-2026,Ahmad Hesam,48 th,L,Kofedi,Observasi Febris,TKTP,-
+8,1-9-2026,A. Rahman,50 th,L,Pakamban Daya,Observasi Febris,TKTP,-
+9,1-9-2026,Moh. Tijani,62 th,L,Pakandangan Sanggra,GERD,Lambung,-
+10,1-9-2026,Adam Asraf,11 bln,L,Sentol Daya,Observasi Febris,TKTP,-
+11,1-9-2026,Wildatin Hasanah,21 th,P,Jaddung,Bumil GE + Gastritis,Lambung + R. Serat,-
+12,2-9-2026,Ali Makki,51 th,L,Pragaan Laok,Observasi Febris,TKTP,-
+13,2-9-2026,Ali Makki,52 th,L,Pakamban Daya,VAPP,TKTP,-
+14,2-9-2026,Adam Asraf,11 bln,L,Sentol Daya,Observasi Febris,TKTP,-
+15,2-9-2026,Moh. Tijani,62 th,L,Pakandangan Sanggra,GERD,Lambung,-
+16,2-9-2026,A. Rahman,50 th,L,Pakamban Daya,Observasi Febris,TKTP,-
+17,2-9-2026,Hilya Majda,4 th,P,Sentol Daya,Observasi Febris,TKTP,-
+18,2-9-2026,Muhammad Naufal,13 th,L,Pragaan Daya,Observasi Febris,TKTP,-
+19,2-9-2026,Munhadi,60 th,L,Larangan Perreng,Observasi Febris,TKTP,-
+20,2-9-2026,Rusmiyati,47 th,P,Karduluk,Observasi Sesak,TKTP,-
+21,2-9-2026,Wildatin H.,21 th,P,Jaddung,Gastritis,Lambung,-
+22,3-9-2026,Adam Asraf,11 bln,L,Sentol Daya,Observasi Febris,TKTP,-
+23,3-9-2026,Hilya Majda,4 th,P,Sentol Daya,Observasi Febris,TKTP,-
+24,3-9-2026,Ali Makki,51 th,L,Pragaan Laok,Observasi Febris,TKTP,-
+25,3-9-2026,Ali Makki,52 th,L,Pakamban Daya,VAPP,TKTP,-
+26,3-9-2026,Dinggal,72 th,L,Jaddung,Sesak,TKTP,-
+27,3-9-2026,Rusmiyati,47 th,P,Karduluk,Sesak,TKTP,-
+28,3-9-2026,Muhammad Naufal,13 th,L,Pragaan Daya,Observasi Febris,TKTP,-
+29,3-9-2026,Shidiq,63 th,L,Karduluk,TB,TKTP,-
+30,3-9-2026,Layyinah,44 th,P,Jaddung,Observasi Febris,TKTP,-
+31,3-9-2026,Khairiyah,55 th,P,Larangan Perreng,Gastritis Observasi Typhoid,TKTP,-
+32,3-9-2026,A. Rahman,50 th,L,Pakamban Daya,Observasi Febris,TKTP,-
+33,3-9-2026,Moh. Tijani,62 th,L,Pakandangan Sanggra,GERD,Lambung,-
+34,3-9-2026,Mayata,2 th,P,Prenduan,Observasi Vomiting,TKTP,-
+35,3-9-2026,Khairunnisa S,8 th,P,Sentol Daya,GEA,R. Serat,-
+36,3-9-2026,Khoyyimah,28 th,P,Karduluk,Bumil,TKTP,-
+37,4-9-2026,A. Rahman,50 th,L,Pakamban Daya,Observasi Febris,TKTP,-
+38,4-9-2026,Hilya Majda,4 th,P,Sentol Daya,Observasi Febris,TKTP,-
+39,4-9-2026,Ali Makki,52 th,L,Pakamban Daya,VAPP,TKTP,-
+40,4-9-2026,Dinggal,72 th,L,Jaddung,Sesak,TKTP,-
+41,4-9-2026,Rusmiyah,47 th,P,Karduluk,Sesak,TKTP,-
+42,4-9-2026,Muhammad Naufal,13 th,L,Pragaan Daya,Observasi Febris,TKTP,-
+43,4-9-2026,Mayata,2 th,P,Prenduan,Vomiting,TKTP,-
+44,4-9-2026,Khairunnisa,8 th,P,Sentol Daya,GEA,R. Serat,-
+45,4-9-2026,Abd. Mukti,54 th,L,Karduluk,Gastritis,Lambung,-
+46,4-9-2026,Rahmat P.,6 th,L,Karduluk,Gastritis,Lambung,-
+47,4-9-2026,Suhana,72 th,P,Jaddung,DM + HT,DM + R. Garam,-
+48,5-9-2026,Dinggal,72 th,L,Jaddung,Sesak,TKTP,-
+49,5-9-2026,Shidiq,63 th,L,Karduluk,TB,TKTP,-
+50,5-9-2026,Layyinah,44 th,P,Jaddung,Observasi Febris,TKTP,-
+51,5-9-2026,Mayata,2 th,P,Prenduan,Vomiting,TKTP,-
+52,5-9-2026,Khairunnisa,8 th,P,Sentol Daya,GEA,R. Serat,-
+53,5-9-2026,Abdul Mukti,54 th,L,Karduluk,Gastritis,Lambung,-
+54,5-9-2026,Rahmat,6 th,L,Karduluk,Gastritis,Lambung,-
+55,5-9-2026,Suhana,72 th,P,Jaddung,DM + HT,DM + R. Garam,-
+56,5-9-2026,Yusuf,47 th,L,Karduluk,Vertigo,TKTP,-
+57,5-9-2026,Isnamiyah,17 th,P,Prenduan,GERD,Lambung,-
+58,5-9-2026,Samiyatun,27 th,P,Sentol Laok,GERD,Lambung,-
+59,5-9-2026,Moidah,74 th,P,Sentol Laok,Observasi Febris,TKTP,-
+60,5-9-2026,Ainur Rofik,22 th,L,Pragaan Laok,Observasi Febris,TKTP,-
+61,7-9-2026,Layyinah,44 th,P,Jaddung,Observasi Febris,TKTP,-
+62,7-9-2026,Yusuf,47 th,L,Karduluk,Vertigo,TKTP,-
+63,7-9-2026,Isnamiyah,17 th,P,Prenduan,GERD,Lambung,-
+64,7-9-2026,Samiyatun,27 th,P,Sentol Laok,GERD,Lambung,-

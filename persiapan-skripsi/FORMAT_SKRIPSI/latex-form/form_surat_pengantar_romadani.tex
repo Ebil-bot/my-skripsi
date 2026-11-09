@@ -1,0 +1,288 @@
+% ==============================================================================
+% FORMULIR SURAT PENGANTAR (KP / SKRIPSI / MAGANG)
+% FAKULTAS SAINS DAN TEKNOLOGI - UNIVERSITAS BAHAUDIN MUDHARY MADURA (UNIBA MADURA)
+% ==============================================================================
+% Dokumen LaTeX ini diadaptasi persis 1:1 dari:
+%   "Form Surat Pengantar KP-skripsi.docx"
+%
+% FITUR & PENGGUNAAN:
+% 1. Mode Terisi (Digital/Ketik):
+%    Data pemohon: Mohammad Romadani (NIM: 2302310271)
+% 2. Mode Blanko Kosong (Cetak Manual):
+%    Cukup aktifkan \formkosongtrue di bawah ini untuk mencetak formulir kosong.
+%
+% Kompilasi: pdflatex form_surat_pengantar_romadani.tex
+% ==============================================================================
+
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{mathptmx} % Times New Roman standar akademik FST UNIBA
+\usepackage[a4paper, top=1.2cm, bottom=1.2cm, left=1.2cm, right=1.2cm]{geometry}
+\usepackage{tabularx, array, makecell, multirow}
+\usepackage{graphicx}
+\usepackage{ragged2e}
+\usepackage{etoolbox}
+\usepackage{calc}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\pagestyle{empty} % Form 1 halaman resmi tanpa nomor halaman
+
+% ==============================================================================
+% 1. PENGATURAN MODE FORMULIR
+% ==============================================================================
+\newif\ifformkosong
+
+% Aktifkan baris di bawah jika ingin mencetak BLANKO KOSONG:
+% \formkosongtrue
+
+% Biarkan nonaktif jika ingin mencetak FORMULIR YANG SUDAH DIKETIK / TERISI:
+\formkosongfalse
+
+
+% ==============================================================================
+% 2. PENGATURAN ISIAN DATA MAHASISWA & PENGAJUAN
+% ==============================================================================
+
+% --- Data Mahasiswa 1 (Pemohon Utama) ---
+\newcommand{\namaMhsSatu}{Mohammad Romadani}
+\newcommand{\nimMhsSatu}{2302310271}
+\newcommand{\prodiMhsSatu}{Informatika}
+
+% --- Data Mahasiswa 2 (Kosongkan {} jika pengajuan individu) ---
+\newcommand{\namaMhsDua}{}
+\newcommand{\nimMhsDua}{}
+\newcommand{\prodiMhsDua}{}
+
+% --- Dosen Pembimbing ---
+\newcommand{\dosenPembimbing}{Mohammad Iqbal Bachtiar, S.T., M.T.}
+
+% --- Pilihan Jenis Surat Pengantar ---
+% 1 = Pengantar Kerja Praktek, 2 = Pengantar Skripsi, 
+% 3 = Pengantar Dosen Pembimbing Skripsi, 4 = Pengantar Magang Berdampak
+\newcommand{\pilihanPengantar}{2}
+
+% --- Instansi / Perusahaan Tujuan ---
+\newcommand{\instansiPerusahaan}{Balai Desa Manding Daya}
+
+% --- Isian Khusus Pengantar KP / Skripsi ---
+\newcommand{\judulPenelitian}{RANCANG BANGUN APLIKASI MOBILE PELAYANAN ADMINISTRASI DESA BERBASIS ANDROID UNTUK MENINGKATKAN EFISIENSI PELAYANAN MASYARAKAT PADA KANTOR DESA MANDING DAYA}
+\newcommand{\jangkaWaktu}{1 November 2026 - 31 Januari 2027}
+\newcommand{\identitasSuratBalasan}{} % Dikosongkan jika permohonan pertama (Catatan **)
+
+% --- Tanggal & Pengesahan ---
+\newcommand{\kotaTanggal}{Sumenep, 30 Oktober 2026}
+
+% --- Koordinator ---
+\newcommand{\namaKoordinator}{Zeinor Rahman, S.Pd., M.Pd.}
+\newcommand{\nikKoordinator}{19960306.202108.1.061}
+
+
+% ==============================================================================
+% 3. HELPER MACROS
+% ==============================================================================
+
+\newcommand{\dotline}[1]{\makebox[#1]{\dotfill}}
+\newcommand{\ruleline}[1]{\makebox[#1]{\hrulefill}}
+
+% Kolom Tabel
+\newcolumntype{L}[1]{>{\RaggedRight\arraybackslash}p{#1}}
+\newcolumntype{C}[1]{>{\Centering\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\RaggedRight\arraybackslash}X}
+\newcolumntype{Z}{>{\RaggedRight\arraybackslash}p{\dimexpr\linewidth - 5.0cm - 5\tabcolsep\relax}}
+
+
+\begin{document}
+
+% ==============================================================================
+% KOP SURAT RESMI FAKULTAS SAINS DAN TEKNOLOGI UNIBA MADURA
+% ==============================================================================
+\noindent
+\begin{tabular*}{\linewidth}{@{}m{2.4cm}@{\hspace{0.2cm}}m{\dimexpr\linewidth - 2.6cm\relax}@{}}
+  \centering
+  \includegraphics[width=2.2cm]{kop.png} &
+  \centering
+  {\fontsize{11}{14}\selectfont\bfseries KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI}\\[2pt]
+  {\fontsize{13}{16}\selectfont\bfseries UNIVERSITAS BAHAUDIN MUDHARY MADURA}\\[2pt]
+  {\fontsize{11.5}{14.5}\selectfont\bfseries FAKULTAS SAINS DAN TEKNOLOGI}\\[3pt]
+  {\fontsize{11}{14}\selectfont\bfseries PROGRAM STUDI \ifformkosong\underline{\hspace{5.5cm}}\else\ifdefempty{\prodiMhsSatu}{\underline{\hspace{5.5cm}}}{\MakeUppercase{\prodiMhsSatu}}\fi}
+\end{tabular*}
+\vspace{2pt}
+\hrule height 1.2pt
+
+\vspace{10pt}
+
+% ==============================================================================
+% JUDUL FORMULIR
+% ==============================================================================
+\begin{center}
+  {\fontsize{13}{16}\selectfont\bfseries FORMULIR SURAT PENGANTAR}
+\end{center}
+
+\vspace{8pt}
+
+% ==============================================================================
+% TABEL ISIAN DATA
+% ==============================================================================
+\renewcommand{\arraystretch}{1.3}
+\noindent
+\begin{tabularx}{\linewidth}{@{}L{4.7cm} C{0.3cm} Y Y@{}}
+  % Nama
+  Nama & : & 
+  \ifformkosong
+    (Nama Mahasiswa 1) & (Nama Mahasiswa 2) \\
+  \else
+    \ifdefempty{\namaMhsDua}{%
+      \multicolumn{2}{Z}{\namaMhsSatu} \\
+    }{%
+      \namaMhsSatu & \namaMhsDua \\
+    }%
+  \fi
+  
+  % NIM
+  NIM & : & 
+  \ifformkosong
+    \dotline{5.8cm} & \dotline{5.8cm} \\
+  \else
+    \ifdefempty{\namaMhsDua}{%
+      \multicolumn{2}{Z}{\nimMhsSatu} \\
+    }{%
+      \nimMhsSatu & \nimMhsDua \\
+    }%
+  \fi
+  
+  % Program Studi
+  Program Studi & : & 
+  \ifformkosong
+    \dotline{5.8cm} & \dotline{5.8cm} \\
+  \else
+    \ifdefempty{\namaMhsDua}{%
+      \multicolumn{2}{Z}{\prodiMhsSatu} \\
+    }{%
+      \prodiMhsSatu & \prodiMhsDua \\
+    }%
+  \fi
+  
+  % Dosen Pembimbing
+  Dosen Pembimbing & : & 
+  \multicolumn{2}{Z}{%
+    \ifformkosong
+      \dotline{\linewidth}%
+    \else
+      \dosenPembimbing%
+    \fi
+  } \\
+  
+  % Surat Pengantar (Tanpa Ceklist Box, Sesuai Asli)
+  Surat Pengantar* & : & 
+  \multicolumn{2}{Z}{%
+    1. Pengantar Kerja Praktek \newline
+    2. Pengantar Skripsi \newline
+    3. Pengantar Dosen Pembimbing Skripsi \newline
+    4. Pengantar Magang Berdampak%
+  } \\
+  
+  % Instansi / Perusahaan
+  Instansi/Perusahaan & : & 
+  \multicolumn{2}{Z}{%
+    \ifformkosong
+      \dotline{\linewidth} \newline
+      \dotline{\linewidth}%
+    \else
+      \instansiPerusahaan%
+    \fi
+  } \\
+  
+  % Subheader pembatas
+  \multicolumn{4}{@{}l@{}}{\rule{0pt}{1.3em}\textit{\textbf{Isian berikut untuk pengantar KP / Skripsi}}} \\[2pt]
+  
+  % Judul Penelitian
+  Judul Penelitian & : & 
+  \multicolumn{2}{Z}{%
+    \ifformkosong
+      \dotline{\linewidth} \newline
+      \dotline{\linewidth} \newline
+      \dotline{\linewidth}%
+    \else
+      \judulPenelitian%
+    \fi
+  } \\
+  
+  % Jangka Waktu
+  Jangka waktu penelitian & : & 
+  \multicolumn{2}{Z}{%
+    \ifformkosong
+      \dotline{\linewidth}%
+    \else
+      \jangkaWaktu%
+    \fi
+  } \\
+  
+  % Identitas Surat Balasan
+  Identitas Surat Balasan** & : & 
+  \multicolumn{2}{Z}{%
+    \ifformkosong
+      \dotline{\linewidth}%
+    \else
+      \identitasSuratBalasan%
+    \fi
+  } \\
+\end{tabularx}
+
+\vspace{16pt}
+
+% ==============================================================================
+% TANDA TANGAN & PENGESAHAN (PERSIS FORM ASLINYA)
+% ==============================================================================
+\noindent
+\begin{minipage}[t]{0.48\linewidth}
+  \vphantom{\kotaTanggal}\\[22pt] % Jeda tinggi tanggal + 2 enter
+  \centering
+  Menyetujui\\[2pt]
+  Koordinator ****Kerja Praktek/Skripsi\\[1.8cm]
+  \ifformkosong (Nama Dosen) \else \underline{\namaKoordinator} \fi\\[3pt]
+  \ifformkosong NIK.\ruleline{3.8cm} \else NIK. \nikKoordinator \fi
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.48\linewidth}
+  \centering
+  \ifformkosong Sumenep, \ruleline{2.5cm} 20\dots\dots \else \kotaTanggal \fi\\[22pt] % Jarak 2 enter ke Pemohon
+  Pemohon\\[2pt]
+  \vphantom{Koordinator ****Kerja Praktek/Skripsi}\\[1.8cm]
+  \ifformkosong
+    \begin{tabular*}{\linewidth}{@{}C{4.1cm}@{\extracolsep{\fill}}C{4.1cm}@{}}
+      (Nama Mahasiswa 1) & (Nama Mahasiswa 2) \\[3pt]
+      NIM. \ruleline{2.6cm} & NIM. \ruleline{2.6cm}
+    \end{tabular*}%
+  \else
+    \ifdefempty{\namaMhsDua}{%
+      \underline{\namaMhsSatu}\\[3pt]
+      NIM. \nimMhsSatu%
+    }{%
+      \begin{tabular*}{\linewidth}{@{}C{4.1cm}@{\extracolsep{\fill}}C{4.1cm}@{}}
+        \underline{\namaMhsSatu} & \underline{\namaMhsDua} \\[3pt]
+        NIM. \nimMhsSatu & NIM. \nimMhsDua
+      \end{tabular*}%
+    }%
+  \fi
+\end{minipage}
+
+\vfill
+
+% ==============================================================================
+% CATATAN KAKI (FOOTNOTE RESMI)
+% ==============================================================================
+\noindent
+\rule{\linewidth}{0.4pt}\\[4pt]
+{\fontsize{8.5}{11}\selectfont
+\begin{tabular}{@{}ll@{}}
+  Cat : & *Tulis alamat Instansi/perushaan yg dituju \\
+        & **Diisi untuk permohonan kedua dan seterusnya \\
+        & ***Form ini diketik bukan tulis tangan \\
+        & ****Koordinator pilih salah satu
+\end{tabular}
+}
+
+\end{document}

@@ -1,0 +1,20 @@
+# Handle line endings - prevent LF->CRLF conversion
+* text=auto
+
+# Explicitly declare text files
+*.md text
+*.tex text
+*.log text
+*.aux text
+*.pdf text
+*.docx text
+*.md text
+
+# Git should NOT convert these
+*.png binary
+*.jpg binary
+*.zip binary
+*.gz binary
+
+# Obsidian vault - ignore in main repo (keep its own .git)
+Obsidian Vault/
