@@ -6,15 +6,14 @@
 *.tex text
 *.log text
 *.aux text
-*.pdf text
-*.docx text
-*.md text
+*.bib text
+*.ris text
 
-# Git should NOT convert these
+# Binary files - Git MUST NOT convert line endings
+*.docx binary
+*.pdf binary
 *.png binary
 *.jpg binary
+*.jpeg binary
 *.zip binary
 *.gz binary
-
-# Obsidian vault - ignore in main repo (keep its own .git)
-Obsidian Vault/
